@@ -1,0 +1,33 @@
+# Implementation Plan - Slime Clicker: The Ultimate Evolution (v10.0)
+
+This update pushes the game toward a professional "Idle/Clicker" standard with deep progression and high-end feedback.
+
+## Proposed Changes
+
+### [Progression & Skills]
+
+#### [MODIFY] [main.py](file:///C:/Users/dell/.gemini/antigravity/scratch/slime-clicker/main.py)
+- **XP System**: Replace the simple click counter with an XP bar. XP required for next stage = `base_xp * (multiplier ^ stage)`.
+- **Active Skills**:
+    - **Overdrive (10s)**: Doubles Click Power. 60s cooldown.
+    - **Midas Touch (5s)**: Every click gives 5x score. 120s cooldown.
+- **Dynamic Background**: Update parallax colors and particle intensity based on `slime.stage`.
+
+#### [MODIFY] [slime.py](file:///C:/Users/dell/.gemini/antigravity/scratch/slime-clicker/slime.py)
+- **State Feedback**: Slime vibrates or glows brighter when a skill is active.
+
+### [UI/UX Overhaul]
+
+#### [MODIFY] [ui.py](file:///C:/Users/dell/.gemini/antigravity/scratch/slime-clicker/ui.py)
+- **XP Bar**: A sleek, glowing bar at the top of the game area.
+- **Skill HUD**: New buttons on the left with circular cooldown indicators.
+- **Premium Glass**: Add "blur" simulation and better border highlights.
+- **Dynamic Colors**: UI accents will match the Slime's current stage color.
+
+## Verification Plan
+
+### Manual Verification
+- Verify XP bar fills correctly and triggers evolution at 100%.
+- Test Skill activation and cooldown timers.
+- Observe UI color shifts when the slime evolves.
+- Verify background parallax intensity increases in later stages.

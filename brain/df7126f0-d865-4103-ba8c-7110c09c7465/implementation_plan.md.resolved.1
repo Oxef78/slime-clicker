@@ -1,0 +1,31 @@
+# Stabilization & Polish Plan
+
+Goal: Resolve technical lints, complete missing implementations, and ensure full state persistence for 'Masterclass' features.
+
+## Proposed Changes
+
+### [Component] Particles ([particles.py](file:///c:/Users/dell/.gemini/antigravity/scratch/slime-clicker/particles.py))
+- #### [MODIFY] [particles.py](file:///c:/Users/dell/.gemini/antigravity/scratch/slime-clicker/particles.py)
+  - Complete `FloatingText.draw` implementation.
+  - Cast values to `int` in particle physics to resolve Pyre lints.
+
+### [Component] Game Logic ([main.py](file:///c:/Users/dell/.gemini/antigravity/scratch/slime-clicker/main.py))
+- #### [MODIFY] [main.py](file:///c:/Users/dell/.gemini/antigravity/scratch/slime-clicker/main.py)
+  - Update [run](file:///c:/Users/dell/.gemini/antigravity/scratch/slime-clicker/main.py#152-329) loop to pass font to `FloatingText.draw`.
+  - Refactor dictionary accesses to be more type-safe for Pyre.
+  - Integrate all new progression variables (Prestige, Skills, Criticals) into [save_game](file:///c:/Users/dell/.gemini/antigravity/scratch/slime-clicker/main.py#357-371) and [__init__](file:///c:/Users/dell/.gemini/antigravity/scratch/slime-clicker/ui.py#6-17) loading.
+
+### [Component] Slime Physics ([slime.py](file:///c:/Users/dell/.gemini/antigravity/scratch/slime-clicker/slime.py))
+- #### [MODIFY] [slime.py](file:///c:/Users/dell/.gemini/antigravity/scratch/slime-clicker/slime.py)
+  - Standardize particle indexing to resolve Pyre lints.
+
+## Verification Plan
+
+### Automated Tests
+- Run `python main.py` to verify no runtime errors.
+- Check console logs for "SFX" and "MUSIC" events.
+
+### Manual Verification
+- Test shop purchases and verify they persist after restart.
+- Confirm [FloatingText](file:///c:/Users/dell/.gemini/antigravity/scratch/slime-clicker/particles.py#119-137) (e.g., "+1" or "CRIT!") is visible on click.
+- Verify Ascension reset resets the correct variables and keeps prestige multiplier.

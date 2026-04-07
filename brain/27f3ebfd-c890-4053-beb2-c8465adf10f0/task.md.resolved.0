@@ -1,0 +1,14 @@
+# Slime Clicker Task List
+
+- [/] Initial Planning and Project Setup
+    - [x] Set up project directory
+    - [ ] Create implementation plan
+    - [ ] Set up project structure
+- [ ] Base Game Implementation
+    - [ ] Create main game loop with `pygame`
+    - [ ] Implement slime clicking and score
+    - [ ] Add basic slime animation (squish effect)
+- [ ] Iterative Improvements (Future)
+    - [ ] Add upgrades store
+    - [ ] Add multiple slime types
+    - [ ] Add particle effects and sounds

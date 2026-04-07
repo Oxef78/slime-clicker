@@ -1,0 +1,50 @@
+# Task: Mutation Lab & Expansion Phase
+
+- [x] Phase 1: Mutation Lab Design & UI
+    - [x] Create detailed visual mockup/design for the Lab tab
+    - [x] Implement `MutationLab` UI class (Glass containers, liquid shaders, neon accents)
+    - [x] Add "Tab" switching system to the main UI
+- [x] Phase 2: Mutation Mechanics
+    - [x] Define Mutation data structure (Genetic Perks: Explosive Clicks, Golden Slime, etc.)
+    - [x] Implement "Crystal" currency logic (placeholder for testing)
+    - [x] Create mutation unlocking and slotting system
+- [x] Phase 3: Visual Evolution (The "DA" Polish)
+    - [x] Add dynamic liquid animations for Lab tanks
+    - [x] Implement slime visual variants based on active mutations
+    - [x] Implement mutation gameplay effects (Explosive, Golden, etc.)
+- [x] Phase 4: Crystal Grotto (Idle Mining)
+    - [x] Implement the Grotto Tab UI
+    - [x] Establish active and idle crystal mining mechanics
+- [x] Phase 6: Ascension Tree (Cosmic Progression)
+    - [x] Implement Prestige Points (PP) calculation based on Gold earned
+    - [x] Create the Celestial Tree UI (Nodes, connections, glowing cosmic theme)
+    - [x] Design and implement 12 Perk Nodes across 4 branches
+    - [x] **Adaptive UI**: Implement Theme system for the entire interface
+- [x] Phase 7: Final Polish & "DA" (Art Direction)
+    - [x] Slime-type specific UI theming
+    - [x] Smooth tab transitions (fade FX)
+    - [x] Celestial Tree cosmic background (nebula/stars)
+    - [x] Premium overlays (scanlines/glow)
+ for hits and transformations
+- [x] Phase 5: Slime Arena (Combat Layer)
+    - [x] Design the Arena UI (Boss HP bar, circular timer, combat logs)
+    - [x] Implement Boss spawning and scaling logic (Exponential HP/Damage)
+    - [x] Create combat mechanics (Click DMG, Idle DPS, defeat rewards)
+    - [x] Implement Boss visual variants (Corrupted/Giant Slimes)
+- [x] Phase 8: World Evolution & Soul Companions
+- [x] Phase 9: The Slime Sanctuary (Village Layer)
+    - [x] Create building data structure & classes
+- [x] Phase 10: Monetization & Meta-Progression (Steam Freemium)
+    - [x] Design "Aether" (Premium Currency) system and UI display
+    - [x] Create "Cash Shop" Tab UI featuring Skins, Boosters, and Auto-Miners
+    - [x] Implement progression throttling (The "Wall") to encourage purchases
+    - [x] Add Steamworks SDK placeholders for microtransactions logic
+- [x] Phase 11: "The Ultimate Bijou" (Game Feel & Golden Events)
+    - [x] Dynamic Mouse Trail & Click Bursts
+    - [x] "Golden Glint" Random Flying Event (Golden Cookie equivalent)
+    - [x] Cosmic Skin Implementation (Visual Override for Slime)
+    - [x] Advanced Stats Metrics & UI Display
+- [ ] Phase 12: UI Layout Fixes & Fullscreen
+    - [ ] Add Fullscreen support in [main.py](file:///c:/Users/dell/.gemini/antigravity/scratch/slime-clicker/main.py)
+    - [ ] Move Settings and Stats panels to the top of the UI
+    - [ ] Adjust Shop/Grotto upgrade buttons to avoid bottom Tab bar overlap

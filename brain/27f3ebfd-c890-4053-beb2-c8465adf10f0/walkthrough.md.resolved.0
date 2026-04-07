@@ -1,0 +1,26 @@
+# Walkthrough - Slime Clicker v1.0
+
+I have implemented the first iteration of the Slime Clicker game in Python using `pygame`.
+
+## Features Delivered
+- **Interactive Slime**: A cute green slime that reacts to clicks.
+- **Micro-animations**: A physics-based "squish" effect when clicking, using a spring-damping system for a premium feel.
+- **Score System**: Tracks how many slimes have been "harvested".
+- **Clean Architecture**: Modular code split into [main.py](file:///C:/Users/dell/.gemini/antigravity/scratch/slime-clicker/main.py), [slime.py](file:///C:/Users/dell/.gemini/antigravity/scratch/slime-clicker/slime.py), and [ui.py](file:///C:/Users/dell/.gemini/antigravity/scratch/slime-clicker/ui.py) for easy iterative improvements.
+
+## Files Created
+- [main.py](file:///C:/Users/dell/.gemini/antigravity/scratch/slime-clicker/main.py): Game loop and event handling.
+- [slime.py](file:///C:/Users/dell/.gemini/antigravity/scratch/slime-clicker/slime.py): Slime logic and rendering.
+- [ui.py](file:///C:/Users/dell/.gemini/antigravity/scratch/slime-clicker/ui.py): User interface elements.
+
+## How to Run
+1. Ensure you have `pygame` installed (`pip install pygame`).
+2. Run the game:
+   ```bash
+   python main.py
+   ```
+
+## Next Iterations
+- Add an upgrade shop (auto-clickers, click multipliers).
+- Visual polish: Particle effects on click, background textures.
+- Multiple slime types with different behaviors.

@@ -1,0 +1,44 @@
+# Implementation Plan - Slime Clicker Phase 3 Completion
+
+This plan focuses on finalizing the "Skill Mastery & Environment" phase, adding depth to the progression system and visual polish to the late-game stages.
+
+## Proposed Changes
+
+### Skill System Enhancement
+#### [MODIFY] [ui.py](file:///c:/Users/dell/./.gemini/antigravity/scratch/slime-clicker/ui.py)
+- Update [Skill](file:///c:/Users/dell/.gemini/antigravity/scratch/slime-clicker/ui.py#21-34) class to store scaling multipliers (e.g., `power_mult`).
+- Improve [draw_skills](file:///c:/Users/dell/.gemini/antigravity/scratch/slime-clicker/ui.py#114-148) to show level, next level preview, and better cooldown visuals.
+- Enhance tooltips with level-specific stats.
+
+#### [MODIFY] [main.py](file:///c:/Users/dell/./.gemini/antigravity/scratch/slime-clicker/main.py)
+- Update skill calculation logic to incorporate `power_mult`.
+- Balance cost scaling for late-game skill levels.
+
+### Visual Effects & Stages
+#### [MODIFY] [particles.py](file:///c:/Users/dell/./.gemini/antigravity/scratch/slime-clicker/particles.py)
+- [NEW] Add `AmbientParticle` class for stage-specific effects (embers, void shards, light motes).
+- [NEW] Add `DivineRay` class for rays of light emanating from the Divine slime.
+
+#### [MODIFY] [slime.py](file:///c:/Users/dell/./.gemini/antigravity/scratch/slime-clicker/slime.py)
+- Implement `draw_godrays` for the Divine stage (Stage 6).
+- Add stage-specific ambient emission logic.
+
+### Environment & Backgrounds
+#### [MODIFY] [main.py](file:///c:/Users/dell/./.gemini/antigravity/scratch/slime-clicker/main.py)
+- Enhance [_init_layers](file:///c:/Users/dell/.gemini/antigravity/scratch/slime-clicker/main.py#83-96) and [_update_theme](file:///c:/Users/dell/.gemini/antigravity/scratch/slime-clicker/main.py#327-337) to support different shapes (rects for Void, diamonds for Inferno) instead of just circles.
+- Add "Event Horizon" effect for the Void stage (darker vignette).
+
+### Optimization & Cleanup
+#### [MODIFY] [particles.py](file:///c:/Users/dell/./.gemini/antigravity/scratch/slime-clicker/particles.py)
+- Implement a simple cap on total active particles to maintain FPS during high-CPS play.
+
+## Verification Plan
+
+### Manual Verification
+- **Skill Progression**: Level up each skill to Level 5 and verify the power increases as expected.
+- **Stage Transitions**: Verify that reaching Stage 4 (Inferno) triggers ember particles and background shape changes.
+- **Divine Stage**: Reach Stage 6 and verify the specialized "Godray" effect and light motes.
+- **Save/Load**: Ensure skill levels and persistent stage visuals are correctly saved and restored.
+
+### Tools
+- Run `python main.py` and play through to Stage 6 (using high click power or modified initial score for testing).

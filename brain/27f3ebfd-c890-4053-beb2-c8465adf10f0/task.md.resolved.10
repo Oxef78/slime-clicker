@@ -1,0 +1,16 @@
+# Slime Clicker Task List
+
+- [x] Initial Planning and Project Setup
+    - [x] Set up project directory
+    - [x] Create implementation plan
+    - [x] Set up project structure
+- [x] Base Game Implementation
+    - [x] Create main game loop with `pygame`
+    - [x] Implement slime clicking and score
+    - [x] Add basic slime animation (squish effect)
+- [ ] Rimuru-Inspired Fluid Rendering [/]
+    - [ ] Implement "Sag" physics (Bottom-heavy blob shape)
+    - [ ] Add "Drip" particles/droplets that pulse and merge
+    - [ ] Implement high-fidelity translucency (Layered alpha gradients)
+    - [ ] Add sharp anime-style specular highlights
+    - [ ] Implement smooth "Liquid Wobble" (Secondary wave physics)

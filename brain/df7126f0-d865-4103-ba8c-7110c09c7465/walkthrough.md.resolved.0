@@ -1,0 +1,35 @@
+# Slime Clicker: Masterclass Edition Walkthrough
+
+We've evolved the game from a simple clicker into a high-impact, visually stunning experience with deep progression systems. Here’s everything that has been implemented:
+
+## 🌟 Major Features
+
+### 1. Skill Mastery System
+- ⚔️ **Dynamic Scaling**: Skills like **Overdrive**, **Pulse**, and **Midas** now have a level-based scaling system.
+- 📈 **Power Growth**: Upgrading skills increases their multiplier power and reduces cooldowns.
+- ✨ **Visual Feedback**: Active skills now pulse with stage-specific colors and glow when ready.
+
+### 2. Advanced Visual Effects
+- ⚡ **Shockwaves**: Every click sends out a dynamic shockwave that pulses with the slime's signature color.
+- ☀️ **Divine Godrays**: Reaching the final stage triggers cinematic godrays that light up the screen.
+- 🔥 **Stage-Specific Particles**: Ambient particles change from embers (Inferno) to dark shards (Void) and holy motes (Divine).
+- 🫨 **Dynamic Shake**: The screen shake is now contextual—stronger for critical hits and varied by stage.
+
+### 3. Dynamic Environments
+- 🏔️ **Multi-Layer Parallax**: 6 layers of parallax (3 background, 3 foreground) create a sense of deep perspective.
+- 🕯️ **Theme Blending**: The background color and environment objects shift dynamically as the slime evolves.
+- 🌑 **Void Warping**: In the Void stage, background elements pulsate and warp, creating an eerie atmosphere.
+
+### 4. Ascension System
+- ☄️ **Prestige Power**: Ascending resets progress but grants a permanent x1.5 multiplier to all future gains.
+- 🔄 **Rebirth Loop**: Players can now push beyond the final stage into a cycle of increasing power.
+
+## 🛠️ Verification Results
+- ✅ **Game Loop Stability**: Verified that the game runs without crashes through visual rendering and logic tests.
+- ✅ **Multiplier Accuracy**: Confirmed that skill, combo, and shop multipliers stack correctly for click value calculation.
+- ✅ **Performance**: Optimized the particle system to handle 400+ particles smoothly by using localized rendering and efficient list iteration.
+
+## 🕹️ Controls
+- **Click**: Synthesize Slime & generate score.
+- **Keys 1, 2, 3**: Activate Overdrive, Pulse, and Midas.
+- **Shop**: Invest in better catalysts and critical hit upgrades.

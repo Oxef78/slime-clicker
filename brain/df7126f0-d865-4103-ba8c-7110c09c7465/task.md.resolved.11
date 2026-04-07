@@ -1,0 +1,20 @@
+# Task: Mutation Lab & Expansion Phase
+
+- [x] Phase 1: Mutation Lab Design & UI
+    - [x] Create detailed visual mockup/design for the Lab tab
+    - [x] Implement `MutationLab` UI class (Glass containers, liquid shaders, neon accents)
+    - [x] Add "Tab" switching system to the main UI
+- [x] Phase 2: Mutation Mechanics
+    - [x] Define Mutation data structure (Genetic Perks: Explosive Clicks, Golden Slime, etc.)
+    - [x] Implement "Crystal" currency logic (placeholder for testing)
+    - [x] Create mutation unlocking and slotting system
+- [/] Phase 3: Visual Evolution (The "DA" Polish)
+    - [ ] Add particle-based "brewing" or "fusion" animations
+    - [ ] Implement slime visual variants based on active mutations
+    - [ ] Add screen shake/flash events for successful mutations
+- [ ] Phase 4: Crystal Grotto Integration
+    - [ ] Implement idle mining/expedition tab
+    - [ ] Connect crystal harvesting to the Mutation Lab
+- [ ] Phase 5: Arena & Ascension Tree
+    - [ ] Implement Slime Arena (Boss Rush)
+    - [ ] Expand Ascension Tree with deep specialization

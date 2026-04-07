@@ -1,0 +1,12 @@
+# Slime Clicker Task List
+
+- [x] Initial Planning and Project Setup
+- [x] Base Game Implementation
+- [x] Rimuru-Inspired Fluid Rendering
+- [x] Organic Metaball Physics Overhaul
+- [/] Evolution System & Advanced DA
+    - [/] Implement stage-based evolution (Every 20 clicks)
+    - [ ] Redesign eyes using organic fluid rendering
+    - [ ] Create visual styles for stages: Basic, Developed, Sage, Ghostly
+    - [ ] Add "Evolution Flash" and prestige transition effects
+    - [ ] Implement exponential scaling for future levels

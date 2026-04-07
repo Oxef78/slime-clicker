@@ -1,0 +1,42 @@
+# Mutation Lab Implementation Plan
+
+The **Mutation Lab** is a high-end visual feature where players use crystals to enhance their slimes. The goal is to create a "wow" factor with fluid animations and a premium sci-fi/magical lab aesthetic.
+
+## User Review Required
+
+> [!IMPORTANT]
+> The Mutation Lab will introduce a "Tab" system at the bottom or top of the screen to switch between the main game, the Lab, and future features (Arena, Grotto).
+
+## Proposed Changes
+
+### UI & Aesthetics ([ui.py](file:///c:/Users/dell/.gemini/antigravity/scratch/slime-clicker/ui.py))
+- **Tab System**: Create a `TabManager` to handle screen switching.
+- **Lab UI**:
+    - **Glass Containers**: Use [draw_glass](file:///c:/Users/dell/.gemini/antigravity/scratch/slime-clicker/ui.py#97-105) with dynamic "liquid" fills (sine-wave surface).
+    - **Neon Indicators**: Glowing tubes connecting containers to the central slime.
+    - **Interactive Slots**: DNA-style slot icons for active mutations.
+
+### Particle System ([particles.py](file:///c:/Users/dell/.gemini/antigravity/scratch/slime-clicker/particles.py))
+- **Lab Particles**: Add `BubbleParticle` and `SparkParticle` for the liquid containers.
+- **Mutation Effects**: Create `FusionEffect` (particles converging on the slime) for successful mutations.
+
+### Game Logic ([main.py](file:///c:/Users/dell/.gemini/antigravity/scratch/slime-clicker/main.py), [slime.py](file:///c:/Users/dell/.gemini/antigravity/scratch/slime-clicker/slime.py))
+- **State Management**: Track `mutations` and `crystals` in [SaveManager](file:///c:/Users/dell/.gemini/antigravity/scratch/slime-clicker/save_manager.py#4-26).
+- **Slime Variants**: Modify `Slime.draw` to apply visual filters (hue shifts, glow intensities) based on active mutations.
+
+## Visual Direction (The "DA")
+- **Color Palette**: Dark deep purples/blues with bright neon cyan/pink accents.
+- **Animations**:
+    - Slime in a central glass tank, floating slightly.
+    - Floating particles in background (embers/bubbles).
+    - Smooth transitions between tabs.
+
+## Verification Plan
+
+### Automated Tests
+- Verify tab switching does not reset game state.
+- Test mutation cost deduction and perk application.
+
+### Manual Verification
+- Visual inspection of liquid animations.
+- Check if mutations correctly change click power/CPS.

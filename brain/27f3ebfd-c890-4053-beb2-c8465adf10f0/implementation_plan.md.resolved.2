@@ -1,0 +1,28 @@
+# Implementation Plan - Slime Clicker: Artistic Evolution (v3.0)
+
+This update focuses on the "DA" (Direction Artistique) to make the game look premium and visually stunning.
+
+## Proposed Changes
+
+### [Visuals & DA]
+
+#### [MODIFY] [slime.py](file:///C:/Users/dell/.gemini/antigravity/scratch/slime-clicker/slime.py)
+- Implement **Advanced Shading**: Add a core shadow and a highlight (rim light) to give the slime a 3D, translucent feel.
+- Add **Wobble Physics**: Use a sinusoidal function for idle movement to make it feel alive.
+
+#### [MODIFY] [ui.py](file:///C:/Users/dell/.gemini/antigravity/scratch/slime-clicker/ui.py)
+- **Glassmorphism UI**: Use semi-transparent backgrounds for the shop with soft borders.
+- **Iconography**: Add simple procedural icons for upgrades.
+- **Progressive Feedback**: Improve button feedback with scale animations.
+
+#### [MODIFY] [main.py](file:///C:/Users/dell/.gemini/antigravity/scratch/slime-clicker/main.py)
+- **Procedural Background**: Implement a "Magic Forest" background with floating light particles (bokeh effect).
+- **Screen Shake**: Add a subtle camera shake when the player clicks on the slime.
+
+## Verification Plan
+
+### Manual Verification
+- Verify the slime looks "3D" and "slimy" with proper highlights.
+- Ensure the background isn't too distracting but adds depth.
+- Test the screen shake effect (it should feel "juicy" but not nauseating).
+- UI buttons should feel more responsive and premium.

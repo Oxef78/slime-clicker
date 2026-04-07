@@ -1,0 +1,35 @@
+# Implementation Plan - Slime Clicker: The Ultimate Form (v9.0)
+
+This update pushes the Artistic Direction (DA) to its peak, focusing on internal complexity and atmospheric immersion.
+
+## Proposed Changes
+
+### [Fluid Features 2.0]
+
+#### [MODIFY] [slime.py](file:///C:/Users/dell/.gemini/antigravity/scratch/slime-clicker/slime.py)
+- **Internal Matter**: Implement a secondary particle system *inside* the slime body. These "bubbles" or "energy sparks" will be biased toward the top and drift based on the slime's movement.
+- **Expressive Eyes**: 
+    - **Blinking**: Procedural eyelid closing.
+    - **Dynamics**: Pupils will dilate/constrict based on clicks and idle time.
+    - **Liquid Border**: Eyes will have a softer, more integrated look using the thresholding pipeline.
+
+#### [MODIFY] [particles.py](file:///C:/Users/dell/.gemini/antigravity/scratch/slime-clicker/particles.py)
+- **Fluid SPLAT**: Click particles will now leave temporary "stains" or trails to simulate viscous liquid.
+- **Aura**: Sage and Astral forms will emit persistent, soft-glow aura particles.
+
+### [Environment & UI]
+
+#### [MODIFY] [main.py](file:///C:/Users/dell/.gemini/antigravity/scratch/slime-clicker/main.py)
+- **Foreground Parallax**: Add dark, blurry leaves or "vines" in the foreground that move faster than the game layer, creating 3D depth.
+- **Atmospheric Bloom**: Subtle glow around the slime and shop buttons.
+
+#### [MODIFY] [ui.py](file:///C:/Users/dell/.gemini/antigravity/scratch/slime-clicker/ui.py)
+- **Ascension HUD**: A celebratory overlay when a new stage is reached, showing the new form's perks.
+
+## Verification Plan
+
+### Manual Verification
+- Verify the internal bubbles move when the slime jiggles.
+- Observe the eyes for the occasional blink.
+- Check foreground elements for a "cinematic" feel.
+- Ensure the game remains performant with the added visual layers.

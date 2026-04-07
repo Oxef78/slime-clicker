@@ -1,0 +1,28 @@
+# Implementation Plan - Slime Clicker: Organic Metaball Evolution (v6.0)
+
+This update moves away from geometric shapes to a true fluid simulation look using a Metaball/Threshold rendering technique.
+
+## Proposed Changes
+
+### [Metaball Engine]
+
+#### [MODIFY] [slime.py](file:///C:/Users/dell/.gemini/antigravity/scratch/slime-clicker/slime.py)
+- **Node System**: Replace the single body with 20+ "Fluid Nodes" that attract each other.
+- **Physics**: Nodes will have spring-mass physics to simulate a gelatinous, floppy mass.
+- **Rendering (The Secret Sauce)**:
+    1. Create a "Potential Surface" (Grayscale).
+    2. Draw radial gradients for each node onto this surface.
+    3. Use `pygame.transform.threshold` or a custom alpha mask to "cut" the surface at a specific intensity. 
+    4. This creates a single, smooth, organic outline where nodes "melt" into each other perfectly.
+- **Deep Glass Effect**: Apply 3 layers of this thresholded surface (Shadow, Body, Highlight) with slight offsets for a thick, translucent jelly look.
+
+#### [MODIFY] [main.py](file:///C:/Users/dell/.gemini/antigravity/scratch/slime-clicker/main.py)
+- Increase the click impact to trigger a full-body wave through the fluid nodes.
+
+## Verification Plan
+
+### Manual Verification
+- Verify that the slime's outline is a single smooth curve that reacts organically to movement.
+- Ensure that "drips" look like they are stretching out of the main body before detaching (or receding).
+- Confirm that the "round circles" are no longer visible.
+- Monitor CPU/GPU usage; if too slow, reduce node count or surface resolution.

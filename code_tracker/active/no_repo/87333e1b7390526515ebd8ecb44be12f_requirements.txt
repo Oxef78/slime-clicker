@@ -1,0 +1,11 @@
+p# Backend requirements
+fastapi
+uvicorn
+sqlmodel
+ccxt
+python-dotenv
+pytest
+pytest-asyncio
+httpx
+pandas
+h*cascade08hp*cascade082Ufile:///c:/Users/dell/Desktop/AntiGravity%20-%20BotTradingProjet%201/requirements.txt

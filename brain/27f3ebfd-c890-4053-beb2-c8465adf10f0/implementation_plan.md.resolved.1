@@ -1,0 +1,34 @@
+# Implementation Plan - Slime Clicker: The Revolution (v2.0)
+
+This update transforms the simple clicker into a full-fledged idle game with a shop, upgrades, and high-fidelity visual feedback.
+
+## Proposed Changes
+
+### [Core Engine]
+Enhance the game loop to support idle income and particle management.
+
+#### [MODIFY] [slime.py](file:///C:/Users/dell/.gemini/antigravity/scratch/slime-clicker/slime.py)
+- Improve slime rendering with a "glow" effect.
+- Add particle emission logic on click.
+
+#### [MODIFY] [ui.py](file:///C:/Users/dell/.gemini/antigravity/scratch/slime-clicker/ui.py)
+- Add a Shop panel on the right side of the screen.
+- Implement Shop buttons with hover effects and cost scaling.
+- Add "floating text" for click values.
+
+#### [MODIFY] [main.py](file:///C:/Users/dell/.gemini/antigravity/scratch/slime-clicker/main.py)
+- Integrate the Upgrade system logic (CPS - Clicks Per Second).
+- Update game loop to handle idle accumulation.
+
+### [New Components]
+
+#### [NEW] [particles.py](file:///C:/Users/dell/.gemini/antigravity/scratch/slime-clicker/particles.py)
+A lightweight particle system for juicy visual feedback.
+
+## Verification Plan
+
+### Manual Verification
+- Verify that clicking earns more points after buying "Click Power".
+- Verify that "Slime Farm" generates points automatically every second.
+- Check that buttons become disabled when the player can't afford them.
+- Ensure particles don't cause performance drops.

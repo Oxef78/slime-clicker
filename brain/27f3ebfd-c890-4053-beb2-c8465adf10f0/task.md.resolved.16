@@ -1,0 +1,12 @@
+# Slime Clicker Task List
+
+- [x] Initial Planning and Project Setup
+- [x] Base Game Implementation
+- [x] Rimuru-Inspired Fluid Rendering
+- [x] Organic Metaball Physics Overhaul
+- [ ] Final Artistic Refinement & Polish [/]
+    - [/] Add internal "Jelly Bubbles" and core energy effects
+    - [/] Implement expressive fluid eyes (Blinking, Dilation)
+    - [ ] Create foreground parallax layers for immersion
+    - [ ] Add a "Prestige/Evolution" UI popup with stats
+    - [ ] Refine particle trails and splatter physics

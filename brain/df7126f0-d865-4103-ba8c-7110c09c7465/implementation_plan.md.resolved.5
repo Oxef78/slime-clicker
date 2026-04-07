@@ -1,0 +1,68 @@
+# Mutation Lab & Slime Arena Expansion Plan
+
+The goal is to expand Slime Clicker with a high-stakes combat layer (**Slime Arena**) and finalize the visual/mechanical ecosystem of the **Mutation Lab** and **Crystal Grotto**.
+
+## User Review Required
+
+> [!IMPORTANT]
+> The **Slime Arena** will transition the game from pure clicking to a "time-attack" boss system. Clicks will deal direct damage, and CPS will deal damage over time.
+
+## Proposed Changes
+
+### Phase 1-4 (Completed)
+- [x] Tab System & UI Refactor
+- [x] Mutation Lab Visuals & Mechanics
+- [x] Crystal Grotto Mining (Active/Idle)
+- [x] Slime Visual Evolutions
+
+---
+
+### Phase 5: Slime Arena ([ui.py](file:///c:/Users/dell/.gemini/antigravity/scratch/slime-clicker/ui.py), [main.py](file:///c:/Users/dell/.gemini/antigravity/scratch/slime-clicker/main.py))
+Summary: A new combat-focused tab where the player fights increasingly difficult "Boss Slimes".
+
+#### [MODIFY] [ui.py](file:///c:/Users/dell/.gemini/antigravity/scratch/slime-clicker/ui.py)
+- **Arena Tab UI**:
+    - **Boss HP Bar**: A Large, glowing HP bar at the top with a shake effect when hit.
+    - **Combat Timer**: A circular countdown ring.
+    - **Boss Visuals**: Draw a larger, darker "Enemy Slime" with unique eyes and auras.
+    - **Combat Feed**: Simple text logs of damage dealt.
+
+#### [MODIFY] [main.py](file:///c:/Users/dell/.gemini/antigravity/scratch/slime-clicker/main.py)
+- **Boss Lifecycle**:
+    - Track `boss_hp`, `boss_max_hp`, and `battle_timer`.
+    - [update_arena()](file:///c:/Users/dell/.gemini/antigravity/scratch/slime-clicker/main.py#191-211): Handle idle DPS damage and timer expiration.
+    - [spawn_boss(level)](file:///c:/Users/dell/.gemini/antigravity/scratch/slime-clicker/main.py#182-190): Scales damage and HP exponentially.
+- **Combat Logic**:
+    - Clicks in the Arena tab deal `damage` instead of giving [score](file:///c:/Users/dell/.gemini/antigravity/scratch/slime-clicker/ui.py#240-266) directly (or both).
+    - Rewards are granted upon boss defeat.
+
+---
+
+### Phase 6: Ascension Tree ([ui.py](file:///c:/Users/dell/.gemini/antigravity/scratch/slime-clicker/ui.py), [main.py](file:///c:/Users/dell/.gemini/antigravity/scratch/slime-clicker/main.py))
+Summary: A permanent upgrade tree unlocked by spending "Prestige Points" (PP) earned upon ascension.
+
+#### [MODIFY] [ui.py](file:///c:/Users/dell/.gemini/antigravity/scratch/slime-clicker/ui.py)
+- **Evolutionary UI Framework**:
+    - Implement a `current_theme` system that changes colors, glass border-radius, and glow types.
+    - **Adaptive UI**: UI elements (panels, buttons) change their "material" (e.g., stone for Earth type, glowing plasma for Cosmic).
+- **Celestial Map**: A grid or nodes connected by lines with cosmic parallax backgrounds.
+
+---
+
+### Phase 7: Final Polish & "DA"
+- **Slime-Type Specific DA**:
+    - **Physical Branch**: Gritty, metallic UI with heavy mechanical borders.
+    - **Liquid Branch**: Fluid, organic UI with soft glowing edges and bubble particles.
+    - **Crystal/Grotto**: Crystalline, geometric UI with refraction effects.
+    - **Arena/Combat**: Aggressive red/black themes with flashing danger warnings.
+- **Micro-Animations**: Smooth tab transitions and cosmic background for the Tree.
+
+## Verification Plan
+
+### Automated Tests
+- Verify PP calculation is accurate.
+- Test that Tree perks persist after multiple ascensions.
+
+### Manual Verification
+- Visual layout of the Tree nodes.
+- Balance check on PP costs.

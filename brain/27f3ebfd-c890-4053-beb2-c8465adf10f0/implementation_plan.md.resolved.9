@@ -1,0 +1,32 @@
+# Implementation Plan - Slime Clicker: The Great Ascension (v8.0)
+
+This update introduces a "Prestige" evolution system and pushes the Artistic Direction (DA) to a truly organic level by applying fluid rendering to all features (including eyes).
+
+## Proposed Changes
+
+### [Evolution & Progression]
+
+#### [MODIFY] [main.py](file:///C:/Users/dell/.gemini/antigravity/scratch/slime-clicker/main.py)
+- **Evolution Trigger**: Track `total_clicks`. Every 20 clicks, call `slime.evolve()`.
+- **Ascension Visuals**: Trigger a high-intensity screen flash and a massive particle explosion during evolution.
+
+#### [MODIFY] [slime.py](file:///C:/Users/dell/.gemini/antigravity/scratch/slime-clicker/slime.py)
+- **Evolution Stages**: Define visual profiles for each stage:
+    1. **Stage 1 (Pure)**: Pale blue, simple fluid.
+    2. **Stage 2 (Radiant)**: Deep teal, more droplets, faster wobble.
+    3. **Stage 3 (Sage)**: Golden/Emerald glow with internal "energy" particles.
+    4. **Stage 4 (Astral)**: Spectral purple/white, high translucency, trailing "ghost" nodes.
+- **Fluid Eyes**: Eye rendering will now use the same thresholding surface as the body, making them appear to "float" and "fuse" within the liquid mass.
+
+### [Visual Polish]
+
+#### [MODIFY] [particles.py](file:///C:/Users/dell/.gemini/antigravity/scratch/slime-clicker/particles.py)
+- Add "Aura Particles" that float upwards around the Sage/Astral forms.
+
+## Verification Plan
+
+### Manual Verification
+- Verify the slime evolves exactly every 20 clicks.
+- Check that the eyes look organic and "fused" with the body.
+- Verify color transitions are smooth and professional.
+- Test the "Ascension" screen effect for impact.

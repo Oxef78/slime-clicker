@@ -1,0 +1,55 @@
+# Mutation Lab & Slime Arena Expansion Plan
+
+The goal is to expand Slime Clicker with a high-stakes combat layer (**Slime Arena**) and finalize the visual/mechanical ecosystem of the **Mutation Lab** and **Crystal Grotto**.
+
+## User Review Required
+
+> [!IMPORTANT]
+> The **Slime Arena** will transition the game from pure clicking to a "time-attack" boss system. Clicks will deal direct damage, and CPS will deal damage over time.
+
+## Proposed Changes
+
+### Phase 1-4 (Completed)
+- [x] Tab System & UI Refactor
+- [x] Mutation Lab Visuals & Mechanics
+- [x] Crystal Grotto Mining (Active/Idle)
+- [x] Slime Visual Evolutions
+
+---
+
+### Phase 5: Slime Arena ([ui.py](file:///c:/Users/dell/.gemini/antigravity/scratch/slime-clicker/ui.py), [main.py](file:///c:/Users/dell/.gemini/antigravity/scratch/slime-clicker/main.py))
+Summary: A new combat-focused tab where the player fights increasingly difficult "Boss Slimes".
+
+#### [MODIFY] [ui.py](file:///c:/Users/dell/.gemini/antigravity/scratch/slime-clicker/ui.py)
+- **Arena Tab UI**:
+    - **Boss HP Bar**: A Large, glowing HP bar at the top with a shake effect when hit.
+    - **Combat Timer**: A circular countdown ring.
+    - **Boss Visuals**: Draw a larger, darker "Enemy Slime" with unique eyes and auras.
+    - **Combat Feed**: Simple text logs of damage dealt.
+
+#### [MODIFY] [main.py](file:///c:/Users/dell/.gemini/antigravity/scratch/slime-clicker/main.py)
+- **Boss Lifecycle**:
+    - Track `boss_hp`, `boss_max_hp`, and `battle_timer`.
+    - `update_arena()`: Handle idle DPS damage and timer expiration.
+    - `spawn_boss(level)`: Scales damage and HP exponentially.
+- **Combat Logic**:
+    - Clicks in the Arena tab deal `damage` instead of giving [score](file:///c:/Users/dell/.gemini/antigravity/scratch/slime-clicker/ui.py#207-233) directly (or both).
+    - Rewards are granted upon boss defeat.
+
+---
+
+### Phase 6: Final Polish & "DA"
+- **Screen Shake/Flash**: Extreme feedback for Arena hits.
+- **Sound Effects**: Unique combat sounds (impacts, growls).
+- **Ascension Synergy**: Boost Arena damage via the Ascension Tree.
+
+## Verification Plan
+
+### Automated Tests
+- Verify boss HP decreases correctly with clicks and CPS.
+- Test failure condition (timer runs out).
+- Ensure rewards are granted only on victory.
+
+### Manual Verification
+- Visual "feel" of hitting the boss.
+- Balancing boss HP scaling.

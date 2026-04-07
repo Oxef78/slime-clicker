@@ -1,0 +1,32 @@
+# Implementation Plan - Slime Clicker: Hyper-Slimy Edition (v4.0)
+
+This update focuses on making the slime look incredibly organic, fluid, and "slimy" through advanced procedural rendering.
+
+## Proposed Changes
+
+### [Hyper-Slimy Rendering]
+
+#### [MODIFY] [slime.py](file:///C:/Users/dell/.gemini/antigravity/scratch/slime-clicker/slime.py)
+- **Fluid Droplets**: Add 3-5 small satellite blobs that orbit the main body and "fuse" with it using distance-based scaling.
+- **Internal Micro-Bubbles**: Procedural tiny circles that drift upwards inside the slime body.
+- **Specularity 2.0**: Add secondary high-contrast specular highlights to simulate a wet surface.
+- **Gradient Core**: Using multiple layered ellipses with varying alpha and size to simulate a dense core and translucent edges.
+
+#### [MODIFY] [particles.py](file:///C:/Users/dell/.gemini/antigravity/scratch/slime-clicker/particles.py)
+- **Goo Particles**: New particle type that looks like stretched drops of liquid rather than simple circles.
+
+#### [MODIFY] [main.py](file:///C:/Users/dell/.gemini/antigravity/scratch/slime-clicker/main.py)
+- **Click Impact 2.0**: Extreme squish with high-frequency secondary oscillation (wobble aftershock).
+
+### [Infrastructure Refresh]
+
+#### [NEW] [save_manager.py](file:///C:/Users/dell/.gemini/antigravity/scratch/slime-clicker/save_manager.py)
+Standard JSON saving for professional persistence.
+
+## Verification Plan
+
+### Manual Verification
+- The slime should look "wet" and "jiggly" when idle.
+- Internal bubbles should move organically.
+- The "droplets" should make the outline feel less like a perfect ellipse and more like a fluid mass.
+- Performance check: Layered transparency can be heavy, will optimize with surfaces if needed.

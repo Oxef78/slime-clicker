@@ -1,0 +1,50 @@
+# Implementation Plan - Phase 1: Core Infrastructure
+
+Initialize a modular trading bot platform connected to Binance Spot Testnet.
+
+## User Review Required
+
+> [!IMPORTANT]
+> This system is strictly for **Binance Testnet**. You must provide your Testnet API Key and Secret in the `.env` file. The application will fail-fast if a production URL is detected.
+
+## Proposed Changes
+
+### Project Structure
+A modular structure to separate logic, strategies, and persistence.
+
+```text
+/
+├── backend/
+│   ├── api/                # FastAPI endpoints
+│   ├── engine/             # BotManager & task loops
+│   ├── models/             # SQLModel schemas
+│   ├── strategies/         # Trading strategies (BaseStrategy)
+│   ├── utils/
+│   │   └── binance_client.py # CCXT wrapper
+│   ├── config.py           # Env & Fail-fast validation
+│   └── main.py             # FastAPI entry point
+├── frontend/               # React (Vite)
+├── tests/
+│   ├── conftest.py
+│   ├── test_unit.py
+│   └── test_exchange.py
+├── .env.example
+├── requirements.txt
+└── pyproject.toml
+```
+
+### [NEW] [config.py](file:///c:/Users/dell/Desktop/AntiGravity - BotTradingProjet 1/backend/config.py)
+This file will handle environment variables and ensure `BINANCE_BASE_URL` is set to the testnet.
+
+### [NEW] [binance_client.py](file:///c:/Users/dell/Desktop/AntiGravity - BotTradingProjet 1/backend/utils/binance_client.py)
+A wrapper for CCXT to interact with the Binance Testnet.
+
+## Verification Plan
+
+### Automated Tests
+- `pytest -m unit`: For logic validation.
+- `pytest -m exchange`: For real Testnet API calls.
+
+### Manual Verification
+- Verify the application startup fails if `BINANCE_BASE_URL` is not the testnet one.
+- Check balance fetch logs.

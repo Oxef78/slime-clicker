@@ -1,0 +1,157 @@
+{
+    "score": 12954672828.169619,
+    "total_clicks": 654,
+    "click_power": 148,
+    "cps": 500,
+    "xp": 306.6000000000006,
+    "xp_target": 625,
+    "prestige_mult": 17.0,
+    "shake_enabled": false,
+    "crit_chance": 0.33,
+    "crit_mult": 10.0,
+    "achievements": {
+        "first_clicks": true,
+        "master_slime": true,
+        "wealthy": true,
+        "ascended": true,
+        "combo_king": true,
+        "gladiator": true
+    },
+    "skills": {
+        "Overdrive": {
+            "level": 18,
+            "upgrade_cost": 19976977790,
+            "power": 8.800000000000002
+        },
+        "Pulse": {
+            "level": 15,
+            "upgrade_cost": 910029965,
+            "power": 5.699999999999998
+        },
+        "Midas": {
+            "level": 15,
+            "upgrade_cost": 910029965,
+            "power": 19.0
+        }
+    },
+    "shop_items": {
+        "Spore Infusion": {
+            "owned": 27,
+            "cost": 526
+        },
+        "Liquid Core": {
+            "owned": 15,
+            "cost": 1773
+        },
+        "Auto-Catalyst": {
+            "owned": 80,
+            "cost": 1725164720
+        },
+        "Prime Mover": {
+            "owned": 4,
+            "cost": 12206
+        },
+        "Ancient Amber": {
+            "owned": 3,
+            "cost": 675000
+        },
+        "Crystalline Focus": {
+            "owned": 14,
+            "cost": 372523125
+        },
+        "Vicious Edge": {
+            "owned": 5,
+            "cost": 128840
+        }
+    },
+    "crystals": 2324,
+    "mutations": {
+        "Explosive Clicks": {
+            "owned": false,
+            "active": false
+        },
+        "Golden Slime": {
+            "owned": false,
+            "active": false
+        },
+        "Elastic Body": {
+            "owned": false,
+            "active": false
+        },
+        "Void Core": {
+            "owned": false,
+            "active": false
+        },
+        "Crystalline Skin": {
+            "owned": false,
+            "active": false
+        }
+    },
+    "arena_level": 7,
+    "boss_max_hp": 91125,
+    "boss_hp": 61760.21999999999,
+    "prestige_points": 13,
+    "ascension_tree": {
+        "phys_1": {
+            "bought": false
+        },
+        "phys_2": {
+            "bought": false
+        },
+        "phys_3": {
+            "bought": false
+        },
+        "liq_1": {
+            "bought": false
+        },
+        "liq_2": {
+            "bought": false
+        },
+        "liq_3": {
+            "bought": false
+        },
+        "crys_1": {
+            "bought": false
+        },
+        "crys_2": {
+            "bought": false
+        },
+        "crys_3": {
+            "bought": false
+        },
+        "aren_1": {
+            "bought": false
+        },
+        "aren_2": {
+            "bought": false
+        },
+        "aren_3": {
+            "bought": false
+        }
+    },
+    "village_buildings": {
+        "hut": {
+            "level": 1
+        },
+        "altar": {
+            "level": 1
+        },
+        "academy": {
+            "level": 1
+        },
+        "mint": {
+            "level": 2
+        }
+    },
+    "aether": 1300,
+    "last_save_time": 1775563600.7020547,
+    "start_time": 1773911997.3058314,
+    "max_combo": 286,
+    "premium_purchases": {
+        "aether_small": false,
+        "aether_large": false,
+        "time_warp": false,
+        "auto_miner": true,
+        "skin_cosmic": true
+    }
+}

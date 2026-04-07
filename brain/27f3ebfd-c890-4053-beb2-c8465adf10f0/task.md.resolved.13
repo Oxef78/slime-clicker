@@ -1,0 +1,18 @@
+# Slime Clicker Task List
+
+- [x] Initial Planning and Project Setup
+    - [x] Set up project directory
+    - [x] Create implementation plan
+    - [x] Set up project structure
+- [x] Base Game Implementation
+    - [x] Create main game loop with `pygame`
+    - [x] Implement slime clicking and score
+    - [x] Add basic slime animation (squish effect)
+- [x] Rimuru-Inspired Fluid Rendering
+- [/] Hyper-Realistic Soft-Body Evolution
+    - [/] Implement Verlet Integration for soft-body physics
+    - [ ] Create an Alpha-Thresholding rendering pipeline (Organic fusion)
+    - [ ] Add internal fluid particles with custom shaders (simulated)
+    - [ ] Add dynamic specular highlights that follow the body deformation
+    - [ ] Implement multi-layer Parallax Magic Forest
+    - [ ] Add Cinematic Post-Processing

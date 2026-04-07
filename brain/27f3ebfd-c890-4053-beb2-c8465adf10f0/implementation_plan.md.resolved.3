@@ -1,0 +1,37 @@
+# Implementation Plan - Slime Clicker: Professional Edition (v4.0)
+
+This update transitions the game from a prototype to a professional-grade application with persistence, audio, and robust state management.
+
+## Proposed Changes
+
+### [Persistence & State]
+
+#### [NEW] [save_manager.py](file:///C:/Users/dell/.gemini/antigravity/scratch/slime-clicker/save_manager.py)
+Handles JSON serialization of the game state (score, upgrades, skins).
+
+#### [MODIFY] [main.py](file:///C:/Users/dell/.gemini/antigravity/scratch/slime-clicker/main.py)
+- Refactor logic into a `Game` class for better lifecycle management.
+- Integrate save/load on startup and exit.
+- Implement auto-save every 60 seconds.
+
+### [Audio System]
+
+#### [NEW] [audio.py](file:///C:/Users/dell/.gemini/antigravity/scratch/slime-clicker/audio.py)
+A wrapper for `pygame.mixer` to handle sound effects (SFX) and background music (BGM).
+- *Note: Since I cannot provide actual audio files, I will implement the system to use placeholders or procedural sounds if possible, and document where to put real assets.*
+
+### [Progression & UI]
+
+#### [MODIFY] [ui.py](file:///C:/Users/dell/.gemini/antigravity/scratch/slime-clicker/ui.py)
+- Add a "Stats" tab in the UI.
+- Implement "Notification" popups for saves and level-ups.
+
+## Verification Plan
+
+### Automated Tests
+- Test JSON saving: Write a dummy state, save it, modify state, load back, and verify equality.
+
+### Manual Verification
+- Verify that score and upgrades persist after closing and reopening the game.
+- Check the console for save confirmation messages.
+- Verify that the game loop remains smooth during auto-saves.

@@ -1,0 +1,33 @@
+# Implementation Plan - Slime Clicker: Soft-Body Fluid Evolution (v7.0)
+
+This update abandons static shapes for a full Physical Soft-Body simulation using Verlet Integration and High-Density Alpha-Thresholding.
+
+## Proposed Changes
+
+### [Soft-Body Engine]
+
+#### [MODIFY] [slime.py](file:///C:/Users/dell/.gemini/antigravity/scratch/slime-clicker/slime.py)
+- **Verlet Particle Ring**: The slime will be defined by a ring of 32+ physical particles connected by distance constraints.
+- **Internal Pressure**: A global "pressure" force will push particles outward to maintain volume.
+- **Rendering Pipeline**:
+    1. Draw the polygon defined by Verlet particles onto a dedicated surface.
+    2. Apply a Gaussian Blur (using Pygame's `transform.smoothscale` trick or layered masks).
+    3. Use `threshold` to cut the alpha at a specific value, creating a perfectly smooth, organic "melted" outline.
+- **Dynamic Specularity**: Highlights will be rendered as separate, thresholded layers to simulate wet, shimmering skin that follows the physics.
+
+#### [MODIFY] [main.py](file:///C:/Users/dell/.gemini/antigravity/scratch/slime-clicker/main.py)
+- Add **Environmental Physics**: Slime will react to the mouse "wind" and mouse distance.
+- Implement **Screen Buffer Post-Processing**: Add a subtle "Vignette" and "Abberation" layer.
+
+### [Professional Infrastructure]
+
+#### [NEW] [save_manager.py](file:///C:/Users/dell/.gemini/antigravity/scratch/slime-clicker/save_manager.py)
+Robust JSON persistence for player data.
+
+## Verification Plan
+
+### Manual Verification
+- Slime should "jiggle" and "sag" realistically with gravity and movement.
+- Outline should be a single, smooth, non-geometric curve.
+- Clicking should cause a "shockwave" to ripple through the particle ring.
+- Performance: Ensure 60FPS on the user's powerful setup.

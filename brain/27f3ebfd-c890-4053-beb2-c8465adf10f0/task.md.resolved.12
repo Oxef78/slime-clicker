@@ -1,0 +1,17 @@
+# Slime Clicker Task List
+
+- [x] Initial Planning and Project Setup
+    - [x] Set up project directory
+    - [x] Create implementation plan
+    - [x] Set up project structure
+- [x] Base Game Implementation
+    - [x] Create main game loop with `pygame`
+    - [x] Implement slime clicking and score
+    - [x] Add basic slime animation (squish effect)
+- [ ] Rimuru-Inspired Fluid Rendering [x]
+- [ ] Organic Metaball Physics Overhaul [/]
+    - [ ] Implement Alpha-Thresholding rendering (Organic fusion)
+    - [ ] Add 20+ internal 'Fluid Nodes' for complex deformation
+    - [ ] Create multi-layered specular mapping (Wet look)
+    - [ ] Implement procedural 'Drip' generation with gravity physics
+    - [ ] Optimize rendering using Pygame's PixelArrays/Surfaces

@@ -1,0 +1,32 @@
+# Walkthrough - Slime Clicker: ULTRA-PREMIUM (v4.0)
+
+The game has reached a professional standard with a complete physical simulation and cinematic rendering.
+
+## High-End Features 💎
+
+### 1. Organic Soft-Body Physics
+- **Verlet Integration**: The slime is no longer a circle. It's a network of 32 physical particles that stretch, sag, and jiggle organically.
+- **Fluid Dynamics**: Every click sends a shockwave through the body, and gravity causes the liquid to "puddle" at the bottom realistically.
+
+### 2. High-Fidelity Rendering
+- **Alpha Smoothing**: Individual particles "melt" together into a single, cohesive fluid mass. No more visible geometric shapes.
+- **Layered Translucency**: A complex layering system creates a sense of thickness and depth, with a dense core and soft, glowing edges.
+- **Cinematic Post-Processing**:
+    - **Vignette**: Focuses the player's eye on the center.
+    - **Parallax Forest**: 3 layers of background stars/fireflies for deep immersion.
+
+### 3. Professional Infrastructure 🏗️
+- **Game Architecture**: Refactored into a robust [Game](file:///C:/Users/dell/.gemini/antigravity/scratch/slime-clicker/main.py#11-154) class for scalability.
+- **Persistence**: High-speed JSON saving. Your score and power-ups are automatically saved every 30 seconds and when you exit.
+- **Mixer Ready**: The audio system is prepared for professional sound integration.
+
+## Files Hierarchy
+- [main.py](file:///C:/Users/dell/.gemini/antigravity/scratch/slime-clicker/main.py): Professional engine controller.
+- [slime.py](file:///C:/Users/dell/.gemini/antigravity/scratch/slime-clicker/slime.py): Soft-body physics and organic rendering.
+- [save_manager.py](file:///C:/Users/dell/.gemini/antigravity/scratch/slime-clicker/save_manager.py): Data persistence layer.
+
+## How to Run
+```bash
+python main.py
+```
+*Tip: Watch how the slime sags when you leave it idle, then click to see the shockwaves ripple through its body!*

@@ -1,0 +1,28 @@
+# Implementation Plan - Slime Clicker: Rimuru Evolution (v5.0)
+
+This update transforms the slime into a truly fluid, "runny" entity inspired by "That Time I Got Reincarnated as a Slime".
+
+## Proposed Changes
+
+### [Fluid Slimy Rendering]
+
+#### [MODIFY] [slime.py](file:///C:/Users/dell/.gemini/antigravity/scratch/slime-clicker/slime.py)
+- **Asymmetric Shape**: Instead of a perfect ellipse, use multiple overlapping circles/ellipses to create a "puddled" bottom.
+- **Droplet System**: Procedurally generate 2-4 "drips" that hang from the slime and pulse with math functions.
+- **Rimuru Gradients**: Use a 5-layer alpha system.
+    1. Outer soft glow (very translucent).
+    2. Translucent body (main color).
+    3. Dense core (darker, more opaque).
+    4. Top rim-light (very bright).
+    5. Sharp highlights (almost white).
+- **Physics**: Add a "gravity sag" effect that increases when the slime is idle and decreases when it's squished.
+
+#### [MODIFY] [main.py](file:///C:/Users/dell/.gemini/antigravity/scratch/slime-clicker/main.py)
+- Update click feedback to include a "splash" of slime droplets.
+
+## Verification Plan
+
+### Manual Verification
+- Verify the slime looks more like a fluid drop than a ball.
+- Ensure the "drips" move smoothly and don't flicker.
+- Check that the new layered rendering doesn't drop the FPS below 60.

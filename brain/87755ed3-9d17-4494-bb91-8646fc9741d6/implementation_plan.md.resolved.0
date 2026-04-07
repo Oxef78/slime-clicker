@@ -1,0 +1,27 @@
+# Implementation Plan - Phase 1: Core Infrastructure
+
+Initialize a modular trading bot platform connected to Binance Spot Testnet.
+
+## User Review Required
+
+> [!IMPORTANT]
+> This system is strictly for **Binance Testnet**. You must provide your Testnet API Key and Secret in the `.env` file. The application will fail-fast if a production URL is detected.
+
+## Proposed Changes
+
+### Project Structure
+A modular structure to separate logic, strategies, and persistence.
+
+- `backend/config.py`: Environment configuration and validation.
+- `backend/utils/client.py`: CCXT Binance client wrapper.
+- `backend/main.py`: FastAPI initialization.
+
+## Verification Plan
+
+### Automated Tests
+- `pytest -m unit`: For logic validation.
+- `pytest -m exchange`: For real Testnet API calls.
+
+### Manual Verification
+- Verify the application startup fails if `BINANCE_BASE_URL` is not the testnet one.
+- Check balance fetch logs.
